@@ -1,6 +1,35 @@
 {
- "actualizado": "2026-12-02T04:17:10.626Z",
+ "actualizado": "2026-12-03T04:13:10.197Z",
  "items": [
+  {
+   "titulo": "Bogotá redujo a la mitad la pobreza multidimensional del agua, pero la ruralidad aún supera el 63%",
+   "url": "https://www.infobae.com/colombia/2026/12/03/bogota-redujo-a-la-mitad-la-pobreza-multidimensional-del-agua-pero-la-ruralidad-aun-supera-el-63/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-02T16:00:00.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/V2A7R6MVURE7PHTNKIFY26QHS4.png?auth=3f8ff3878fcc586be4a1c1e1ed89cfb71dff9c6bf9f9a1c2f4b3a70147c8ce31&smart=true&width=1024&height=512&quality=85"
+  },
+  {
+   "titulo": "Medellín reduce la pobreza monetaria y avanza contra la inseguridad alimentaria",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQTd2MGFQeUdzblhuQUFkZzhYRm1DaDAtSDlfVTNKcDNuSVR3bkZUZUI2VzQ1VjRvM2RDbTNQRjU0UUlMUkxFZU9uSGw3M2RLN1lPdERGcTRiVkRDTzNOX2JkUnVFT2cwSFFiVEpsM3MxU2psMlAybjhvRU90WERBTg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Telemedellín",
+   "fecha": "2026-12-02T13:39:57.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Bogotá redujo la pobreza multidimensional del agua a la mitad, pero en las zonas rurales sigue afectando a más del 63 % de la población",
+   "url": "https://www.eltiempo.com/bogota/bogota-redujo-la-pobreza-multidimensional-del-agua-a-la-mitad-pero-en-las-zonas-rurales-sigue-afectando-a-mas-del-63-de-la-poblacion-3606378",
+   "fuente": "El Tiempo",
+   "fecha": "2026-12-02T08:08:00.000Z",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/02/6b10837694324.jpeg"
+  },
+  {
+   "titulo": "En su rendición de cuentas, Fico sacó pecho: pobreza a la mitad y 1.800 obras en Medellín",
+   "url": "https://www.minuto30.com/en-su-rendicion-de-cuentas-fico-saco-pecho-pobreza-a-la-mitad-y-1-800-obras-en-medellin/1737014/",
+   "fuente": "Minuto30",
+   "fecha": "2026-12-02T02:16:00.000Z",
+   "imagen": "https://staticprd.minuto30.com/wp-content/uploads/2026/12/1-portada-medellin.webp"
+  },
   {
    "titulo": "Prosperidad Social habilitó nuevo link para revisar su estado en Colombia Mayor: paso a paso oficial",
    "url": "https://caracol.com.co/2026/12/02/prosperidad-social-habilito-nuevo-link-para-revisar-su-estado-en-colombia-mayor-paso-a-paso-oficial/",
@@ -22,6 +51,13 @@
    "fuente": "Portafolio",
    "fecha": "2026-12-01T04:30:00.000Z",
    "imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2024/07/11/6690077865dec.jpeg"
+  },
+  {
+   "titulo": "Prosperidad Social habilita nueva herramienta para consultar si tiene subsidios activos",
+   "url": "https://www.noticiasrcn.com/economia/prosperidad-social-habilita-nueva-herramienta-para-consultar-si-tiene-subsidios-activos-1087380",
+   "fuente": "Noticias RCN",
+   "fecha": "2026-12-01T03:24:00.000Z",
+   "imagen": "https://imagenes.noticiasrcn.com/cms/2026/12/01112347/prosperidad-social.webp?w=1280"
   },
   {
    "titulo": "Colombia Mayor: Prosperidad Social habilita micrositio para consultas sobre el programa",
@@ -612,6 +648,14 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMjJsYXgyTnVzRE9CTmEzai10NW85cnNiUEZ5ZzVCeFB5dWtOaWhjYjczTXg2NmpqNWRmTHFtRnJMNTJOWmpmQk5oeUxwSjRoNDJwZjUxeWMzSWVNOFJ0SFM3VjBRQ3BmMlYxU0Fja0QyZ1RWSVNUMlFmczQ2a29yV0lQTGthX2dSclU3UE5jenRKOFMyQjc3NjNqbDFOR1NxTFNoZ0VwNTE2YzI0MnJfY1JhZmtsUdIBtgFBVV95cUxOMjJsYXgyTnVzRE9CTmEzai10NW85cnNiUEZ5ZzVCeFB5dWtOaWhjYjczTXg2NmpqNWRmTHFtRnJMNTJOWmpmQk5oeUxwSjRoNDJwZjUxeWMzSWVNOFJ0SFM3VjBRQ3BmMlYxU0Fja0QyZ1RWSVNUMlFmczQ2a29yV0lQTGthX2dSclU3UE5jenRKOFMyQjc3NjNqbDFOR1NxTFNoZ0VwNTE2YzI0MnJfY1JhZmtsUQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "El Colombiano",
    "fecha": "2026-11-24T18:41:17.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Medellín registró en 2025 sus mejores cifras en reducción de pobreza y desigualdad en 20 años",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOb2EyVnZkTmNMVVBKYWJIekhBYjE5Y3NvM1hFaXQ0Wmk5TklsdlhiX3gyZkV6dXlkSzlXek5vQjB6d1JoaFNGWk9ZLUhwQXJ4cEVDSGRMWWNjUQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Hora 13 Noticias",
+   "fecha": "2026-11-24T18:39:37.000Z",
    "imagen": "",
    "_intentado": true
   },
