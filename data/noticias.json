@@ -1,6 +1,52 @@
 {
- "actualizado": "2026-12-03T04:13:10.197Z",
+ "actualizado": "2026-12-04T05:30:21.652Z",
  "items": [
+  {
+   "titulo": "El Acuerdo de Paz: menos pobreza rural, más coca y oro ilegal",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd1A4LVJ5bTRyT1I2NW1xR01hSlJ5R1RadnA0VGhPb0dwTzNUdE9jTmozU1dhaXMzbHM5bjJ4Z191NzJOZmMtY3dsbDlpR0o4ZWhYRHJDcUQ4X2lZNWF5QVN0WWZSMjhjUDJ3RG9xdlAwWjZTMGdZZUdXSjNXcmNERzlnMVlHdjUzXzFUODZpelJ5bmdvZGJIOFZPX0ZOb2xqOXFGbFpxN1NHYTBncnJUaXRrRFlsZTlmY0cw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "El Colombiano",
+   "fecha": "2026-12-04T05:06:40.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Prosperidad Social propone quién puede postularse a sus programas de economía popular: pobres, víctimas y etnias, uno por familia",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1EWEhmT1VRSXg1N1Z2b3hUNHNXcXBvNnVvNk1NZC1QbnJzeXdPS1RCWVZXZ2prYmk4VVcwWk56MWxzNnJUUXdFZVJkQWR1MF95NkdsUmRjZE9lbmRwc1psR3JzZHYyUlVfbktnM21EVEJ0bktZTGdLRmwyUHBKdw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Mas Colombia",
+   "fecha": "2026-12-04T03:06:37.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Cerca de 500 hogares en Sincelejo están en riesgo de suspensión de la Renta Ciudadana",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaDlqeWFJT1ZyNkFJakVORUpkLUVoQTgzcnFRRmRVNlk4R0tEaGlfMFc1dlJHaWNIdmM0d21JaTBqWWJpN2t4SmpkVVhLX25JRkZ0VHpCb2ZUaHBWSkRfQUJMd3MtZExELVFrRmJ2YThCRDdrNDZ3YkRRcnNvTXk5eXQxaWVOcVlnYy1XR3lBNW5FalZEZ2doTWItUXRpVFVtaUJCeWxzdDlyZkVta2F0RC1aV2kwck1pQmhJVzY5MXN1Y3ZENW1YZEhCOA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "ELHERALDO.CO",
+   "fecha": "2026-12-04T01:21:51.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Colombia en pobreza extrema: ¿Quién tiene la culpa del hambre que golpea a millones de hogares?",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYTh6QXl6UC1hbTA3MW51X2g4LUU0UGxJN2ZUM3NwYVBuZEN1MEpjeEJKT01jeDR0TmdJc1o3ckc5VURRRW8zMDV2bTNNbWZXQmlOVFpxeUM3NmZKR2J2SWR3YW5LSzN6YWxBOXNaZ0xNUVBqckdlTHRobjRnWko1WWxzYmFyR3doZUZQQVRaWTlqNDk2QWVVV2ZB?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "724 | noticias",
+   "fecha": "2026-12-03T14:33:31.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "La pobreza multidimensional del agua en Bogotá cae a mínimos históricos tras la implementación del Índice Azul",
+   "url": "https://www.pulzo.com/nacion/bogota/reduccion-historica-de-la-pobreza-del-agua-en-bogota-impacto-del-indice-azul-2024-2025-PP5370771A",
+   "fuente": "Pulzo",
+   "fecha": "2026-12-02T16:21:00.000Z",
+   "imagen": "https://hermes-files.pulzo2.com/images/6ae82ab5-5624-401f-aac4-58b4b12d377a.jpg"
+  },
+  {
+   "titulo": "Bogotá redujo la pobreza multidimensional del agua de 22,7 % a 11,4 % entre 2024 y 2025",
+   "url": "https://bogota.gov.co/mi-ciudad/planeacion/2026-12/bogota-redujo-la-pobreza-multidimensional-del-agua-en-2025",
+   "fuente": "Bogotá.gov.co",
+   "fecha": "2026-12-02T16:07:00.000Z",
+   "imagen": "https://bogota.gov.co/sites/default/files/2026-12/medicion%20pobreza%20agua.png"
+  },
   {
    "titulo": "Bogotá redujo a la mitad la pobreza multidimensional del agua, pero la ruralidad aún supera el 63%",
    "url": "https://www.infobae.com/colombia/2026/12/03/bogota-redujo-a-la-mitad-la-pobreza-multidimensional-del-agua-pero-la-ruralidad-aun-supera-el-63/",
@@ -68,6 +114,14 @@
    "_intentado": true
   },
   {
+   "titulo": "En Nariño y en el resto de Colombia Petro se tiró la economía y aumentó la pobreza",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVnNKbVYwOTkzYlJIV2F2YjBiY3MyVmZPbFI1cS1UUHBkaTV2SnRqRDlJWXpDSnd3Zm00Z2dGNjhXQ3V3Z1ZhQnJrNUQ0YUdKZ0VQNDNXZlpMd09RODRqQzY5eDNQajMxby1pS3JEQ2VBSDZRYW1PWUVjNzd1eFA5T24wM0J0bXd1aUpNZ0dGajY2NVVGMEp5bzltQWE3SjRuR3FueTJGVmFtMUpjMHJRclNNOVVJZw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "HSB Noticias",
+   "fecha": "2026-11-30T20:51:19.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
    "titulo": "La pobreza también es una forma de desperdiciar talento",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZDFraWxQajBlcDlZY0pKcTZsUVdWRENGRVVLWHg1VEwyMjRTMVZMczBPcE1wTnpXVzdJN09XVEhaY184aThZbko0T29MNTNKajZSU3ZBNG1uMXhySW9nMWpvSUROV2VhMFluZVpQQmhOMk1aRGFNQy15eGttbE5maURaQnNzVDVQUTJJ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Las2orillas",
@@ -80,6 +134,14 @@
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTE5KQnJQNXFzMVBBMDlrUVlTek1iRmFsR3Y1TkJtS3BhNzJIWDVDMEV6WFkyTTRmZWZkaHdTTDZzekNaaWstX25uR2hXMllCUzlLV195VWFEc20zRXlURjFoa21XN1pRVjY1azVkYlBROWJ6MW9PSnQtWm1DM3hSZmJOWnJfbk92Tk9DM3lVeXhEV1BuV3NYZzFLUFdBck1HdHB6OWJhdXRuS285MmZPcHdxZVFXRW9xWXpaN3I3T1FHMlYyOVY4cVdNTUI?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Concejo de Bogotá",
    "fecha": "2026-11-30T14:37:43.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Francia Márquez sobre su gestión con Petro: “El gobierno que yo ayudé a elegir disminuyó la pobreza”",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWjhpMU54clNXMTJuNmwwN2g4cUFwMVZLV0lIOTVJaWFVSGYxdE8weXlUNk55VndMa1V3NHJwTHQ3N2o3cy1WamNRcnRjTUtLMlBPYlFjZnV6SGlSaDNGb01Bc2lESkE2SllfUWRyTFBOQXRMLVA5ZVN5RG9kc1BXb0ZVZlR2SFdUSWdUQWg0WW91NW5BOC1KeHV2VmtJUTJCYkxVcU9iMnRCb1ZQMnNvVlJxd2J2SVdieE9obzhKNF9Ldk9HRS1TRUVfU0zSAeABQVVfeXFMTTdpUTB4SzNhR2JzUFlHRUJkeENTbzZMUkdENW5SbXBVNEVCTDU3NVpYdFpZUm9kSC1CR2xmZ1FTdFV3MThOTGVRaGtKN2tqSjVaYjZCbUR6bVk2TkRpcDRnVU1mc1dvT2M3YkxBd2RCSWx4ZzdpUHh6RWlLR3R6TmtOZHJTSXRWMGIwRnZ2dm02dlZYNEkyZVAyUk50UVQtWjhxbmtwWkdtZ0xweE1yLU5Ic1pkd1VIcHJlcHB0NGc0ZWZIUllRaHYya2hmeXpkLWtsN3N3XzgwOVF2SDNUN04?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Caracol Radio",
+   "fecha": "2026-11-30T12:00:59.000Z",
    "imagen": "",
    "_intentado": true
   },
@@ -866,6 +928,14 @@
    "fuente": "Pulzo",
    "fecha": "2026-11-17T09:21:00.000Z",
    "imagen": "https://hermes-files.pulzo2.com/images/97767830-1225-4738-9a10-a481ed225826.jpg"
+  },
+  {
+   "titulo": "Prosperidad Social destinó $2.388 millones para el quinto ciclo de transferencias en el departamento. Los beneficiarios podrán reclamar los recursos mediante depósitos bancarios o giros. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNT0xEODM1ckdoeVRxUzc2eU9xMk83Qk94OWRrczNkSUFZNzRQcnFBZUxfUWxQNGdDZTR5a1ROWXJERXFsTWJFZ2U5dTZibm5FSFp2Nlh0aW84YlpTWnZhR1pOMzdubUlPUExKWU5YeFFXTFNob2NuVUhrUkdFRkotZVktQjAwc1I1azhfVllmYVNBN0VwT2xDUlZKdXI5Q1YtZV9sWlNlN0hsaXo0NGVqLWh4d3pWaDZKaHhPbDdRWThFMUlKLWpZS1BCV2dNUGVaNVI2UUhYblRmejZDTzRxSVplakpMSUU?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Facebook",
+   "fecha": "2026-11-17T08:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "La UNC desarrolló un índice para medir la pobreza en Córdoba y detectar desigualdades territoriales",
