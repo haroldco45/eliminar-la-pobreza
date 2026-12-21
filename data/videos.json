@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T08:43:41.193Z",
+ "actualizado": "2026-12-21T18:50:26.209Z",
  "items": [
   {
    "id": "DPSrcKj2z98",
@@ -186,6 +186,22 @@
    "visto": "2026-11-27T10:49:03.963Z"
   },
   {
+   "id": "CxZPem9a62I",
+   "titulo": "Prosperidad Social iniciará el 26 de noviembre la sexta entrega del programa Renta Joven",
+   "canal": "Donde Está La Noticia Está Misael",
+   "hace": "hace 3 sem.",
+   "duracion": "0:45",
+   "visto": "2026-12-21T18:50:26.208Z"
+  },
+  {
+   "id": "_leRHHOf8Cg",
+   "titulo": "Directora de Prosperidad Social: Habla sobre los pagos de Renta Ciudadana y Devolución IVA",
+   "canal": "WINTOR ABC",
+   "hace": "hace 3 m",
+   "duracion": "3:10",
+   "visto": "2026-12-21T18:50:26.208Z"
+  },
+  {
    "id": "u5s_e0gcfSg",
    "titulo": "¡Reconocimiento internacional! Prosperidad Social recibe la máxima distinción en sostenibilidad",
    "canal": "Prosperidad Social",
@@ -224,22 +240,6 @@
    "hace": "Transmitido hace 1 día",
    "duracion": "35:21",
    "visto": "2026-12-19T11:51:39.072Z"
-  },
-  {
-   "id": "_bmBQdUPGtA",
-   "titulo": "Pobreza Monetaria: rueda de prensa resultados 2025",
-   "canal": "DANE Colombia",
-   "hace": "Transmitido hace 6 m",
-   "duracion": "1:23:21",
-   "visto": "2026-12-19T11:51:38.457Z"
-  },
-  {
-   "id": "H2VWN76EIQ4",
-   "titulo": "¿Por qué bajó la pobreza monetaria en Colombia? Claves del nuevo informe del DANE",
-   "canal": "Ditu Negocios ",
-   "hace": "hace 6 m",
-   "duracion": "5:00",
-   "visto": "2026-12-19T05:40:04.360Z"
   }
  ]
 }
