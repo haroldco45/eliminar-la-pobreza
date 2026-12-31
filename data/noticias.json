@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T00:37:35.950Z",
+ "actualizado": "2026-12-31T07:51:51.661Z",
  "items": [
   {
    "titulo": "“Estamos aprendiendo a administrar pobreza”",
@@ -46,6 +46,22 @@
    "fuente": "canaltrece.com.co",
    "fecha": "2026-12-25T10:47:00.000Z",
    "imagen": "https://canaltrece.com.co/wp-content/uploads/2026/12/estafa-videollamada-prosperidad-social-portada.jpg"
+  },
+  {
+   "titulo": "Colombia Mayor: Prosperidad Social entregará hasta 430.000 pesos a más de 174 mil beneficiarios en Córdoba",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRGY5dzk1QTRtX3I0bldRQUNERUxRbS0yYUNlSExEc1k0QzczRmx0blNlajMzcDZtM0h5clBMX3pKT204R1hJN1JfZHZQYkY4eDVNZkhCYlAxSm1YcXBYQXVNVnJ3bk42U0xUbjZ5Um01LXYxTDNKbW5RV2tKVUR2eFd4YVY2bVgwR09NOFdPekRmc0MxaGE5WF9BSXRNd1Y1dEdWMm5QTlpLU0lNMlExV2lvdFA4RExDMXJUQVcyOHlBZ1FKdV8wMWdaa0FYQUpIekUyOEhMSk1JUWdUUHhvaHB3?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Prosperidad Social",
+   "fecha": "2026-12-24T23:26:28.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Colombia Mayor: Prosperidad Social entregará hasta 430.000 pesos a más de 82 mil beneficiarios en Cesar",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZV9uQ2xYd1JWM3Voa3d6S00yOE5XWVFJRUk4RmtqRGI4Q0JZdTc4WU90YTA2Mmx2YmNQb0pMczFTQlJNMF8yblVJbGpmMDE4SmxBcno1aWN1OTd2cEZjQlpRUnNOSXl2cEdYSnBJTm9GLU9RVHFiYWhqWGNScnU4M3laY3VrNVFkX0pxOWtfdVp2dUFCZ0dQWVNXcE13UWYwZnBEUk40N0JiUi1NUjBzeEdqdnBGdlh4XzNES0FYQ0NzV2E2WGIxa0VQdXlVamswWEdTdEExSFZ0SVpqemc?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Prosperidad Social",
+   "fecha": "2026-12-24T23:04:02.000Z",
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Colombia Mayor: Prosperidad Social entregará hasta 430.000 pesos a más de 28.000 beneficiarios en Casanare",
@@ -1913,22 +1929,6 @@
    "titulo": "Prosperidad Social confirmó fechas de pagos de Renta Ciudadana y Devolución del IVA en noviembre",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOamZvOXJjdEVyd1VvQlQ2LUN4ZFk1ZlRpYXNzSExLWUlBVFhQWWpGUlFTYzFMT3ROeGNuNkV0YUk1cW9YanZVOHlES3JCaHpHa3N0OU1TR19YZU91cUV5Z2FjZHQybzQxTU1xNVZWSW1paU54aTl3RFR2MDJaNzZudk5lbTUtV1UtNkVCS2wxQkJfZnRmWUp4WHJnWDdqS1FkWGlaRGRHNkhYbUVCZWUzVTRJdmNzNFk?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Aldia.co",
-   "fecha": "2026-11-08T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Prosperidad Social anuncia fecha de pago de Renta Ciudadana y Devolución del IVA en noviembre",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU21fcm1aUDlMa2N6TExNMFhDZFRrYXRxUVRKMjFKTzFwUllkM2l0SVllS3BOdFZQdm4yc2Roa0ZVcGFiNHdvLVJqWGRTaFdWbTNOcWlERzVJTzZEUTJBa0ZMY1duY2tPdDVucm1fdWwwTEZPWnJzbnVpOXZXUlRLWDVqMkNoOVJsU0Q1eVBGVnZLNk9uUVRHR3o0c2pZeWh4SWc?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Ayudas 10",
-   "fecha": "2026-11-08T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Bajo Cauca y Nordeste lideraron niveles de pobreza y déficit habitacional en Antioquia, reveló encuesta de percepción",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZTRsNk5hSU1EZTFLZUlfbmZhXzd2NUtoYWFiOEM1OHJMTkJNNUhNdDRHdElTWVA3QzNPV0F6SHN5VWNvMWZvRVdnd3ZXTDFMb3VrNTA3U3lxV0xLTk0ySm1XeXNHZHBCZGx6VEJBTl95TE4wcXh5Nl90OFU2WXZoZ09keXI4ZEsxWDlhRUxOVFR3SG5IU3JaRThoVjIwdWlfcWlRYUxnUjFfVE01ZnowQXhZdFZsZV84UE1KQU5wLVgxSUxpUTlHVG9WM1JjWks3Q0pqV1lucEswdTJvclZwSHNGYlBxQQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "IFM Noticias",
    "fecha": "2026-11-08T08:00:00.000Z",
    "imagen": "",
    "_intentado": true
