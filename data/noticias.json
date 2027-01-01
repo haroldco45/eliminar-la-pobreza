@@ -1,6 +1,21 @@
 {
- "actualizado": "2027-01-01T02:40:07.761Z",
+ "actualizado": "2027-01-01T10:53:52.332Z",
  "items": [
+  {
+   "titulo": "Prosperidad Social reunió a más de 34.000 personas en asambleas municipales en Tolima",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc3dtQVhvQ28wc0ZycFV1b2k2UTFJYkhvbFVSMVctS2JNaW9ESUhjaW42NGVtRzNEVUs3VUkta1ZSa0pBYnRYRzBqOHEwOXBGeUlCUDhZYzZhM01wcjBHUUtTVE1GT2pyMzA2TGV1ZUlDUGJXS0t2eVRpQlRnMDM5blVKNUk3U0lfdHFQS0cxUjRlaGxYTlBHYlBMTG5Fak1KSDRTWlV3cWVTRVlsN0pLVng1ZFFTYWN5bXVj?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "El Cronista",
+   "fecha": "2027-01-01T05:08:31.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Candidatos a la Alcaldía de Medellín hablan de lucha contra la pobreza",
+   "url": "https://www.minuto30.com/video/candidatos-la-alcalda-de-medelln-hablan-de-lucha-contra-la-pobreza/69827/",
+   "fuente": "Minuto30",
+   "fecha": "2026-12-31T16:03:00.000Z",
+   "imagen": "https://i.ytimg.com/vi/hI3vimhP1T4/hqdefault.jpg"
+  },
   {
    "titulo": "“Estamos aprendiendo a administrar pobreza”",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ003MWVlX0JPTWNyNGN4RDRkMmhXMW9BbjI3djZ0TU5pa3UwclhUQXVUZklzd1VBMUtuWEFxY0ZyUkgyQ2RUQTNvbDVhcHRuVkJPTGFYbmxhc0dabVNMUUJ5UUZfZFJQd2V4c204a2Q4ZUlmLVVuYjJOUUp3YV9hRWF2Q1NabWRqaF9zZUprZzRqNnFsWVJPbEpaVHcxaTDSAZ8BQVVfeXFMTkNNNzFlZV9CT01jcjRjeEQ0ZDJoVzFvQW4yN3Y2dE1OaWt1MHJYVEF1VGZJc3dVQTFLblhBcWNGclJIMkNkVEEzb2w1YXB0blZCT0xhWG5sYXNHWm1TTFFCeVFGX2RSUHdleHNtOGtkOGVJZi1VbmIyTlFKd2FfYUVhdkNTWm1kamhfc2VKa2c0ajZxbFlST2xKWlR3MWkw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
@@ -1913,22 +1928,6 @@
    "titulo": "Prosperidad Social fijó del 13 al 28 de noviembre el quinto pago de Renta Ciudadana y Compensación del IVA",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUEM1ajBMdmwxTDlqd0tWV3BDNTRsRXMxZVhwcG5aS0h6Xzc4RVQtUFN0V09BX0NDc2lraTdXenFwY25kc3BuSnVCSTlUVGVyWnhzajQ3UTQwZHNmbzItRTRJTDRmbTVPLWkta3BWajExMk5CNWhqOFhMQndrM21GZjNXMjNSS3VpeExWRUZHSlhiU3p4blk3TnpCaTAxQVZoUlZZOVNnNlBVZ1I0TG9LWjRVUW0?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "IFM Noticias",
-   "fecha": "2026-11-09T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "De una inscripción a última hora a liderar Prosperidad Social en Vaupés",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZy1JenFJNFhuOTVuS0FuazZibENJU1ppemR1TTYyZ3AzekpudTgwYWhMMWZiUzFKMzRyTngwcmZhVDRkVC1rNm1KQzBKMFRlSm9nSGJrZ2xoM0V5QWRSM29XRjJwRVFkdkt4a0pNWEg0Q0pDVm9zZElIbXJFSUl6Nlc2VDcxZjhDWWdBNFhkU1dPSENLbUpRSl9FYXlzNkV5RktKSkJEMkVUQkRrMzl6RlZCd1Y?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Prosperidad Social",
-   "fecha": "2026-11-09T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "LINK para consultar si es beneficiario de Renta Ciudadana en noviembre de 2026",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX0YzanozdTh3bEhLQ2MxeEdRRzBadV9Ncl9LYThKNVVUMVpUOEFaUGt6Vk16aFROeklPZ2dDcFIzRFFiR3ZwWlI4YzRlZU0yY1E4azRPY05jb0lTcnlYdll2c0pxTmQweURMdTkwMzNFSWFaVTI5bTVnZWludHA3LUlKZWZjbmt3XzRSTEgxMDBSLTVQeFlIbXIwenJuV2pROWxvcUI1Y9IBpwFBVV95cUxPXzlzbTBhdHpYOENYZW5FbjFIZmNLWU51Vmw4a2RYREZvVHJMcDBMbHJrVmRueElMa2N1c29nSHh5b2htcmdRVlZvWFdfdzdUWGtoZF9ZQkR1UXhzalZGeDdQaVBIb1MwM1drQVJ5RG5qLXNhRzducnJKaVZlOS1sRVdQaEIzUUVYYkJNUm5wZ0FkV1JaZElWTEhUMl93YzQ5akEyRzAzbw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "La FM",
    "fecha": "2026-11-09T08:00:00.000Z",
    "imagen": "",
    "_intentado": true
